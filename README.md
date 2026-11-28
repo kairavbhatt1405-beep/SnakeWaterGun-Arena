@@ -34,7 +34,7 @@ Snake, Water, and Gun is a classic game similar to Rock, Paper, Scissors. The pl
 
 1. Clone this repository:
    ```bash
-   git clone https://github.com/YOUR-USERNAME/python-showdown.git
+   git clone https://github.com/kairavbhatt1405-beep/python-showdown.git
    ```
 2. Navigate to the project folder.
 3. Run the game:
